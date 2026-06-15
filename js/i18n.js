@@ -222,11 +222,11 @@ const I18N = {
 const CONTACT = {
   wa: "9647722210666",
   tel1: "+9647722210666",
-  tel2: "+9647722211126",
+  tel2: "+9647722210666",
   tel1_disp: "0772 221 0666",
-  tel2_disp: "0772 221 1126",
-  ig: "https://instagram.com/al_masa_mobile_company",
-  fb: "https://facebook.com/",
+  tel2_disp: "0772 221 0666",
+  ig: "https://www.instagram.com/p/C-xrlF8CFbZ/",
+  fb: "https://www.facebook.com/share/p/14jUtPqeQee/",
   maps: "https://maps.google.com/?q=Samarra+Al-Qadisiyah"
 };
 
