@@ -220,11 +220,11 @@ const I18N = {
 };
 
 const CONTACT = {
-  wa: "9647722210666",
-  tel1: "+9647722210666",
-  tel2: "+9647722210666",
-  tel1_disp: "0772 221 0666",
-  tel2_disp: "0772 221 0666",
+  wa: "9647748049085",
+  tel1: "+9647748049085",
+  tel2: "+9647748049085",
+  tel1_disp: "0774 804 9085",
+  tel2_disp: "0774 804 9085",
   ig: "https://www.instagram.com/p/C-xrlF8CFbZ/",
   fb: "https://www.facebook.com/share/p/14jUtPqeQee/",
   maps: "https://maps.google.com/?q=Samarra+Al-Qadisiyah"
